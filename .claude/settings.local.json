@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(agentclaw scan:*)",
+      "Bash(agentclaw version:*)",
+      "Bash(agentclaw attack:*)",
+      "Bash(agentclaw:*)"
+    ]
+  }
+}
